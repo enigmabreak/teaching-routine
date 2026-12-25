@@ -27,6 +27,3 @@ Get the latest signed APK from the [Releases](https://github.com/enigmabreak/tea
 - **Internet (`INTERNET`)** — Used only by the native updater to check/download signed releases over HTTPS.
 - **Install packages (`REQUEST_INSTALL_PACKAGES`)** — Hands verified updates to Android's installer.
 
-## Current Release
-
-- **Version:** `v1.0.0` (Android 7.0+ / API 24+)
