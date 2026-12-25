@@ -1,6 +1,6 @@
 # Teaching Routine
 
-An offline-first Android tutoring planner for managing student schedules, class progress, homework, expenses, and live session timers.
+An Android tutoring planner for managing student schedules, class progress, homework, expenses, and live session timers.
 
 ## Download
 
